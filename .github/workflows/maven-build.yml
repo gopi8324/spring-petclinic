@@ -38,7 +38,7 @@ jobs:
           username: ${{ secrets.DOCKERHUB_USER}}
           password: ${{ secrets.DOCKERHUB_TOKEN}}
 
-      - name: image push into docker repository
-        run: docker push ${{ secrets.DOCKERHUB_USER}}/spring-petclinic:1.0
+    #  - name: image push into docker repository
+    #   run: docker push ${{ secrets.DOCKERHUB_USER}}/spring-petclinic:1.0
 
 
